@@ -1,0 +1,16 @@
+# Strand 1 — Open
+# Core packages included. Add your domain-specific packages below.
+# Install with: pip install -r requirements.txt
+
+# ── Core ─────────────────────────────────────────────────────────────────────
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+scikit-learn>=1.2
+
+# ── Add your own packages below ───────────────────────────────────────────────
+# Image work:      pillow>=9.0
+# Audio work:      librosa>=0.10
+# NLP / text:      transformers>=4.30, spacy>=3.5
+# LLM API:         anthropic>=0.20, openai>=1.0
+# Interactive viz: plotly>=5.0
